@@ -14,7 +14,7 @@ Projeto feito para o Projeto Integrador Extensionista (PIE I, II e III).
 Node.js, Express, Sequelize, MySQL e React
 
 ## Estrutura
-- /docs: Documento de Visão
+- /docs: Documento de Visão, MER e wireframes
 - /backend: API REST (Node + Express)
 - /frontend: interface web (React)
 - /database: scripts SQL
